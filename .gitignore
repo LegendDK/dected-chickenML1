@@ -9,8 +9,10 @@ ENV/
 env/
 
 # Dataset and model files
-dataset/
+dataset/images/*
+dataset/samples/*
 models/
+
 
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
