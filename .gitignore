@@ -1,48 +1,58 @@
-# Byte-compiled / optimized / DLL files
+# ==========================
+# Python
+# ==========================
 __pycache__/
 *.py[cod]
-*$py.class
+*.pyo
+*.pyd
 
-# Virtual environment
+# Virtual Environment
 venv/
-ENV/
+.venv/
 env/
 
-# Dataset and model files
+# ==========================
+# Dataset
+# ==========================
 dataset/images/*
+!dataset/images/.gitkeep
+
 dataset/samples/*
+!dataset/samples/.gitkeep
+
+# Jika ada dataset lain yang besar
+dataset/raw/
+dataset/processed/
+
+# ==========================
+# Model hasil training
+# ==========================
 models/
+*.pt
+*.pth
+*.onnx
+*.h5
+*.keras
 
-
-# Jupyter Notebook checkpoints
-.ipynb_checkpoints/
-
-# Log files
+# ==========================
+# Log & Cache
+# ==========================
+logs/
+runs/
 *.log
 
-# OS-specific files
+# ==========================
+# Jupyter Notebook
+# ==========================
+.ipynb_checkpoints/
+
+# ==========================
+# VS Code
+# ==========================
+.vscode/
+
+# ==========================
+# OS
+# ==========================
 .DS_Store
 Thumbs.db
-
-# Editor-specific files
-.vscode/
-.idea/
-
-# Python package files
-*.egg
-*.egg-info/
-dist/
-build/
-*.manifest
-*.spec
-
-# Pipenv files
-Pipfile.lock
-
-# Pytest cache
-.pytest_cache/
-
-# Coverage reports
-htmlcov/
-.coverage
-*.cover
